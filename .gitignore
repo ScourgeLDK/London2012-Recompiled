@@ -1,0 +1,12 @@
+PUBLICAR.md
+NOTAS.md
+*.iso
+*.rvz
+*.wbfs
+*.wia
+*.ciso
+*.code
+*.zip
+/launcher/london2012/app/
+**/target/
+motor/game-build/code/
