@@ -21,15 +21,18 @@ Windows may warn that the program is unrecognized, because it is not digitally s
 
 ## Features
 - 360p to 8K, FSR 3.1, anti-aliasing, and HD textures made from your own game
+- Frame rate: automatic, 30, 60, 120, 240 or unlimited (above 60, extra frames are drawn between the game's own)
 - The game teaches and asks for moves using the buttons and stick of your controller (PlayStation, Xbox, Nintendo, or keyboard and mouse) instead of the Wii Remote
 - No wrist strap warning screens at startup
 - Up to 4 controllers on one PC
-- Online rooms for up to 4 players with a 6-character code, on the same network
+- Online rooms for up to 4 players with a 6-character code, on the same network or over the internet
 - "Hold to repeat the button", for anyone who cannot press quickly
 - Mods, save backups, and a launcher in 42 languages
+- The launcher tells you when there is a new version and installs it, without opening a browser
 
 ## Known limits
-- Online only finds rooms on the same network. It does not work over the internet yet.
+- Online over the internet is new. It was tested through the real meeting service, but not yet between two homes. Some connections (mobile or shared ones) may block it.
+- Privacy: PCs find each other through the public service [ntfy.sh](https://ntfy.sh) and learn their own address from a public STUN server (Cloudflare or Google). Addresses are sent encrypted and never shown or logged by the game. Those services see your IP, as any website does, and ntfy.sh keeps it in its logs for up to 60 days. After that the PCs talk directly, so each one has to use the other's IP. Share the code only with people you know, or choose "Same network only".
 - Online was tested with 4 games running on one PC, not yet between different PCs.
 - Everyone in a room must use the same version.
 - Heavy events may drop below 60 fps on older processors.
