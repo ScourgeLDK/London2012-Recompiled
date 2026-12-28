@@ -20,7 +20,10 @@ Play **your own copy** of *Mario & Sonic at the London 2012 Olympic Games* (Wii)
 Windows may warn that the program is unrecognized, because it is not digitally signed.
 
 ## Features
-- 360p to 8K, FSR 3.1, anti-aliasing, and HD textures made from your own game
+- 360p to 8K, FSR 3.1 and anti-aliasing
+- HD screens: the launcher redraws your own game's letters, buttons and event pictures at 4x (about 1 GB, made on your PC)
+- The game in Brazilian Portuguese (menus, event instructions and advice), besides the six languages on the disc
+- Resolutions up to 4K and beyond
 - Frame rate: automatic, 30, 60, 120, 240 or unlimited (above 60, extra frames are drawn between the game's own)
 - The game teaches and asks for moves using the buttons and stick of your controller (PlayStation, Xbox, Nintendo, or keyboard and mouse) instead of the Wii Remote
 - No wrist strap warning screens at startup

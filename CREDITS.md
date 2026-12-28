@@ -14,4 +14,4 @@
 
 The modified engine is in the `motor/` folder of `London2012-Source-Code.zip`, under **Releases**. The changes are summarized in [CHANGES.md](CHANGES.md). The full license texts are in the package, in `motor/licencas`.
 
-Trademarks and characters belong to their owners.
+Trademarks and characters belong to their owners. The 18 character artworks in `artes` are official art, © Nintendo and © SEGA; they are not covered by the GPL.
